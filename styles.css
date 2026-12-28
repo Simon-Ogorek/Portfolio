@@ -1,0 +1,209 @@
+.kripa-normal {
+  font-family: "Kripa", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+body
+{
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  justify-content: center;
+}
+
+.header-text-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  text-align: center;
+  vertical-align: center;
+  align-items: center;
+}
+
+
+.title-text {
+  font-family: "Kripa";
+  font-size: clamp(0.5rem, 6rem, 10rem);
+  margin-bottom: 0;
+  margin-top: 0vh;
+}
+
+.subtitle-text-container
+{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.subtitle-text-container .subtitle-text
+{
+  padding: 0rem 1rem;
+}
+
+.subtitle-text {
+  font-family: "Kripa";
+  font-size: clamp(0.5rem, 2rem, 4rem);
+  margin-top: 0;
+}
+
+.logo-carousel {
+  width: 100%;
+  height: 15vh;
+  background-image: url('carousel.jpg');
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  animation: slide-texture 150s linear infinite;
+  margin-top: 4rem;
+}
+
+@keyframes slide-texture {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: -15000px 0;
+  }
+}
+
+.section
+{
+
+}
+
+.section-title
+{
+  font-family: "Kripa";
+  font-size: clamp(0.5rem, 3rem, 4rem);
+  padding-left: clamp(0.5rem, 2rem, 4rem);
+  margin-bottom: clamp(0.5rem, 1rem, 2rem);
+  font-weight: 800;
+}
+
+.section-info
+{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+
+.section-info h3,h4,h5,h6
+{
+  text-align: right;
+  margin: 0rem clamp(0.5rem, 2rem, 4rem);
+  margin-right: clamp(0.5rem, 3rem, 4rem);
+  align-self: flex-end;
+}
+
+.section-info h3
+{
+  font-family: "Kripa";
+  font-size: clamp(0.5rem, 2rem, 4rem);
+}
+
+.section-info h4
+{
+  font-family: "Kripa";
+  font-size: clamp(0.5rem, 1rem, 2rem);
+}
+
+.section-info h5
+{
+  font-family: "Kripa";
+  font-size: clamp(0.5rem, 1rem, 2rem);
+  font-weight: 300;
+}
+
+.section-info h6
+{
+  font-family: "Kripa";
+  font-size: clamp(0.5rem, 1rem, 2rem);
+  font-weight: 200;
+  font-style: italic;
+}
+
+li
+{
+  margin-left: clamp(0.5rem, 2rem, 4rem);
+  width: 90vw;
+  font-family: "Kripa";
+  font-size: clamp(0.5rem, 1.15rem, 2rem);
+}
+
+p
+{
+  font-family: "Kripa";
+  font-size: clamp(0.5rem, 1.2rem, 2rem);
+}
+
+.project-links
+{
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  padding-right: 2rem;
+}
+
+.github
+{
+  content: url("github.webp");
+  width: 2.5rem;
+}
+
+.paper
+{
+  content: url("text.png");
+  width: 2.5rem;
+}
+
+.demo
+{
+  content: url("play.png");
+  width: 2.5rem;
+}
+
+.section-content p
+{
+  margin-left: clamp(0.5rem, 4rem, 6rem);
+  margin-left: clamp(0.5rem, 2rem, 6rem);
+}
+
+.project-descriptor
+{
+  display: flex;
+  flex-direction: row;
+  width: 98vw;
+  gap: clamp(0.5rem, 1rem, 2rem);
+}
+
+.project-descriptor .paragraph
+{
+  flex: 2;
+}
+
+
+.paragraph
+{
+  display:flex;
+  flex-direction: column;
+  gap: clamp(0.1rem, 0.25rem, 0.5rem);
+}
+
+.project-descriptor .paragraph
+{
+  flex: 1;
+}
+
+
+.paragraph p
+{
+  margin-bottom: 0;
+}
