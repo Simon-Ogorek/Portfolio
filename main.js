@@ -85,6 +85,7 @@ class GameState
         if (this.fruitPosition[0] === latestPosition[0] && this.fruitPosition[1] === latestPosition[1])
         {
             this.snakeLength++;
+            console.log(500 * 1/Math.pow(this.snakeLength,1/8));
             let conflicted = true;
             while (conflicted)
             {
@@ -108,8 +109,6 @@ class GameState
         while (this.snakeHistory.length > this.snakeLength)
             this.snakeHistory.shift();
 
-        console.log("updated");
-
         this.draw();
     }
 
@@ -131,7 +130,7 @@ class GameState
         while (true)
         {
             this.update();
-            await sleep(500);
+            await sleep(500 * 1/Math.pow(this.snakeLength,1/8));
         }
         
     }

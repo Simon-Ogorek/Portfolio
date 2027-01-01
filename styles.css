@@ -7,15 +7,16 @@
 
 body
 {
-  width: 100vw;
+  width: 100%;
+  margin: 0;
   overflow-x: hidden;
 }
 
 .header {
   display: flex;
   flex-direction: column;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  min-height: 100vh;
   justify-content: center;
 }
 
@@ -31,7 +32,7 @@ body
 
 .title-text {
   font-family: "Kripa";
-  font-size: clamp(0.5rem, 6rem, 10rem);
+  font-size: clamp(3rem, 8vw, 6rem);
   margin-bottom: 0;
   margin-top: 0vh;
 }
@@ -50,7 +51,7 @@ body
 
 .subtitle-text {
   font-family: "Kripa";
-  font-size: clamp(0.5rem, 2rem, 4rem);
+  font-size: clamp(1rem, 3vw, 2rem);
   margin-top: 0;
 }
 
@@ -129,7 +130,7 @@ body
 li
 {
   margin-left: clamp(0.5rem, 2rem, 4rem);
-  width: 90vw;
+  width: auto;
   font-family: "Kripa";
   font-size: clamp(0.5rem, 1.15rem, 2rem);
 }
@@ -176,7 +177,7 @@ p
 {
   display: flex;
   flex-direction: row;
-  width: 98vw;
+  width: 100%;
   gap: clamp(0.5rem, 1rem, 2rem);
 }
 
@@ -215,8 +216,8 @@ p
 
 .snake-game
 {
-  height: 450;
-  width: 500;
+  height: auto;
+  width: min(450px, calc(100vw - 2rem));
 
   box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
 }
@@ -257,4 +258,81 @@ p
   max-height: 7vh;
   width: auto;
   height: auto;
+}
+
+@media (max-width: 700px)
+{
+  .header {
+    min-height: 100svh;
+  }
+
+  .title-text {
+    font-size: clamp(2.75rem, 13vw, 4rem);
+  }
+
+  .subtitle-text {
+    font-size: clamp(0.9rem, 4vw, 1.25rem);
+  }
+
+  .section > p[style*="padding"] {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .section-title {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    font-size: clamp(2rem, 9vw, 3rem);
+  }
+
+  .section-info {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .section-info h3,
+  .section-info h4,
+  .section-info h5,
+  .section-info h6 {
+    align-self: flex-start;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    text-align: left;
+  }
+
+  .project-links {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .section-content p {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+
+  li {
+    margin-left: 1rem;
+    margin-right: 1.25rem;
+  }
+
+  .project-descriptor {
+    flex-direction: column;
+  }
+
+  .project-descriptor img {
+    align-self: center;
+    max-width: calc(100% - 2rem);
+    max-height: 45vh;
+  }
+
+  .snake-container {
+    align-items: center;
+    width: 100%;
+  }
+
+  .logo-bar img {
+    max-width: 3rem;
+    max-height: 3rem;
+  }
 }
